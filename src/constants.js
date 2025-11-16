@@ -260,8 +260,8 @@ export const SkillsInfo = [
         "I am a passionate full-stack developer focused on building clean,scalable and modern applications. Proficient in MERN stack and otheradvanced technologies, I aim to deliver smooth user experiences andoptimized solutions.",
       image: portfolio,
       tags: ["HTML", "Tailwind CSS", "JavaScript", "Framer Motion","React JS"],
-      github: "https://github.com/codingmastr/Webverse-Digital",
-      webapp: "https://webversedigital.com/",
+      github: "https://github.com/Yush-1111/Ayush-portfolio",
+      webapp: "https://ayush-portfolio-three-cyan.vercel.app/",
     },
    
   ];  
