@@ -26,10 +26,9 @@ const About = () => {
 
             <ReactTypingEffect
               text={[
-                'Fullstack Developer',
-                'App Developer',
-                'UI/UX Designer',
-                'Coder',
+                'Full Stack Web Developer',
+                'MERN Stack Developer',
+                'Coder'
               ]}
               speed={100}
               eraseSpeed={50}
@@ -50,7 +49,7 @@ const About = () => {
 
           {/* BUTTON */}
           <a
-            href="https://drive.google.com/file/d/1qTAEtbb1issH4rOGAMkapqqo816lLIDO/view?usp=drivesdk"
+            href="https://drive.google.com/file/d/1eToYU0g-fGEKy7fnVObBQ9ej2f3mIVIH/view?usp=drivesdk"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-8 text-lg font-bold

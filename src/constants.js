@@ -39,6 +39,7 @@ import cybraze from "./assets/company_logo/cybraze.png"
 // Education Section Logo's
 import pragati from "./assets/education_logo/pragati.jpeg"
 import rgpv from "./assets/education_logo/rgpv.png"
+import image from "./assets/education_logo/image.png"
 // import pragati from "./assets/education_logo/pragati.jpeg"
 
 // Project Section Logo's
@@ -121,7 +122,7 @@ export const SkillsInfo = [
       img: cybraze,
       role: "Mern Stack Developer (Intership)",
       company: "Cybraze.Tech ",
-      date: "Feb 2025 - July",
+      date: "Apr 2025 - Sep",
       desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
       skills: [
         "HTML",
@@ -136,37 +137,21 @@ export const SkillsInfo = [
         // " Next Js",
       ],
     },
+   
     {
       id: 1,
-      img: cybraze,
-      role: "React.JS Developer (Internship)",
-      company: "Cybraze.Tech",
-      date: "June 2024 - Dec 2024",
-      desc: "Contributed to innovative projects as a Reactjs Developer, leading frontend  development using technologies such as HTML, CSS, JavaScript, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
+      img: image,
+      role: "Deputy Quality Manager",
+      company: "(D.p) Wires Limited, Ratlam (M.P)",
+      date: "Jan 2024 - Dec 2024",
+      desc: "Maintained ISO IEC 17025 based Quality Management System Conducted internal audits and implemented corrective and preventive actions  Supported NABL accreditation, surveillance, and assessments  Managed quality documentation and record control  Coordinated with NABL assessors during audits  Handled staff training, competency evaluation, and customer complaints  Supported management reviews and continual improvement initiatives",
       skills: [
-        "ReactJS",
-        "Redux",
-        "JavaScript",
-        "Tailwind CSS",
-        "HTML",
-        "CSS",
-        // "SQL",
-      ],
-    },
-    {
-      id: 2,
-      img: cybraze,
-      role: "Web Development (Internship)",
-      company: "Cybraze.tech",
-      date: "June 2022 - August 2022",
-      desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
-      skills: [
-        "HTML",
-        "CSS",
-        "Javascript",
-        "Bootstrap",
+        "Excel ",
+        "PowerPoint",
+        "word",
+        "NABL Document",
         // "Figma",
-        "Material UI",
+        "Testing",
       ],
     },
   ];
