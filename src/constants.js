@@ -35,6 +35,7 @@ import csharpLogo from './assets/tech_logo/csharp.png';
 
 // Experience Section Logo's
 import cybraze from "./assets/company_logo/cybraze.png"
+import Avyukt from "./assets/company_logo/Avyukt.jpeg"
 
 // Education Section Logo's
 import pragati from "./assets/education_logo/pragati.jpeg"
@@ -117,12 +118,33 @@ export const SkillsInfo = [
 ];
 
   export const experiences = [
+
     {
       id: 0,
+      img: Avyukt,
+      role: "Full Stack Developer (Remote Intership)",
+      company: " Avyukt cores technologies, Kanpur",
+      date: "Apr 2026 - Sep  2026",
+      desc: "Developed dynamic and scalable  Project Management System  and Human Resources System Web Appliction  using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
+      skills: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React JS",
+        "TypeScript",
+        "Node JS",
+        "Tailwind CSS",
+        "MongoDb",
+        "Redux",
+        // " Next Js",
+      ],
+    },
+    {
+      id: 1,
       img: cybraze,
       role: "Mern Stack Developer (Intership)",
       company: "Cybraze.Tech ",
-      date: "Apr 2025 - Sep",
+      date: "Apr 2025 - Sep 2025",
       desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
       skills: [
         "HTML",
@@ -139,7 +161,7 @@ export const SkillsInfo = [
     },
    
     {
-      id: 1,
+      id: 2,
       img: image,
       role: "Deputy Quality Manager",
       company: "(D.p) Wires Limited, Ratlam (M.P)",
