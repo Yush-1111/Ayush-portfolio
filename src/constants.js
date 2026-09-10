@@ -41,6 +41,7 @@ import Avyukt from "./assets/company_logo/Avyukt.jpeg"
 import pragati from "./assets/education_logo/pragati.jpeg"
 import rgpv from "./assets/education_logo/rgpv.png"
 import image from "./assets/education_logo/image.png"
+import rookee from "./assets/education_logo/rookee.jpeg"
 // import pragati from "./assets/education_logo/pragati.jpeg"
 
 // Project Section Logo's
@@ -179,7 +180,16 @@ export const SkillsInfo = [
   ];
   
   export const education = [
-   
+
+   {
+      id: 0,
+      img: rookee,
+      school: "LMS Intellipath (IIT Roorkee)",
+      date: "April 2026 - Sep 2026",
+      grade:"Currently Pursuing",
+      desc: "Currently pursuing an Advanced Certification Course in Data Science & AI from IIT Roorkee, gaining hands-on knowledge of Python, Data Science, Machine Learning, Artificial Intelligence, Data Analytics, data preprocessing, exploratory data analysis, data visualization, and machine learning algorithms. Developing practical skills in working with data using Python libraries such as NumPy, Pandas, Matplotlib, and Scikit-learn, along with learning fundamentals of Deep Learning, Neural Networks, and Generative AI through practical assignments and projects.",
+      degree: "IIT Roorkee AI Data Science Engineering Course",
+    },
     {
       id: 1,
       img: rgpv,
