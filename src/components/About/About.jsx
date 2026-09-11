@@ -49,7 +49,7 @@ const About = () => {
 
           {/* BUTTON */}
           <a
-            href="https://drive.google.com/file/d/1eToYU0g-fGEKy7fnVObBQ9ej2f3mIVIH/view?usp=drivesdk"
+            href="https://drive.google.com/file/d/1t45tkB2rBwg6wAuo5BSi4ht7xY8qfoL4/view?usp=drivesdk"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-8 text-lg font-bold
